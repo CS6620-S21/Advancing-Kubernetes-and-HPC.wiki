@@ -13,7 +13,8 @@ Visit https://youtu.be/R8buWw3OnJc for a complete overview of the project.
 | Yumeng Wu          | wu.yume@northeastern.edu                        |
 |                    |                                                 |
 
-##Setup
+## Setup
+
 Please see the respective guides for more information on each topic. It is recommended that you follow the installation guides in the order they are arranged here in general.
 
 1. [[Infrastructure Setup]]
