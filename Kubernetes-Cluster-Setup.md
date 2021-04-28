@@ -1,5 +1,3 @@
-# Kubernetes Cluster Setup
-
 1. Run this [shellscript](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/6179ddae1e8f1107be3766d25f14364390935e0a/dev-environment-setup/kubernetes-setup.sh) to install Kubernetes and Kubeadm/kubelet. In case of any issues, you may want to refer this guide this [guide](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/). 
 2. Execute the command given below to update DNS. Change the IP address values to correspond to your network setup.
 
