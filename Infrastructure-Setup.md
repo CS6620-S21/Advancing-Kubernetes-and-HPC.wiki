@@ -1,5 +1,3 @@
-# Infrastructure Setup
-
 1. Folllow [this guide](https://docs.massopen.cloud/en/latest/openstack/OpenStack-Tutorial-Index.html) to setup the network, configure external access and to create and connect to the VMs.
 
 2. Network Setup
