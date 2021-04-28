@@ -13,15 +13,16 @@ Visit https://youtu.be/R8buWw3OnJc for a complete overview of the project.
 | Yumeng Wu          | wu.yume@northeastern.edu                        |
 |                    |                                                 |
 
-Please see the respective guides for more information on each topic
+##Setup
+Please see the respective guides for more information on each topic. It is recommended that you follow the installation guides in the order they are arranged here in general.
 
-[Infrastructure setup](Infrastructure Setup)
+1. [[Infrastructure Setup]]
 
-Kubernetes cluster setup
+2. [[Kubernetes Cluster Setup]]
 
-Kubevirt setup
+3. [[Kubevirt Setup]]
 
-Containerized Lustre setup, filesystem check & recovery
+4. [[Containerized Lustre Setup, Filesystem Check and Recovery]]
 
-Operator Setup (to do auto scale up/down)
+5. [[Operator Setup]] (to do auto scale up/down)
 
