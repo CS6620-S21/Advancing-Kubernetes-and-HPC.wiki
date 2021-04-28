@@ -8,27 +8,16 @@
 
    We shall also create an internal network for the nodes to connect with each other.  The screenshots below illustrate the process, step by step. 
 
-   ![InternalNetwork01](/Users/vedaj/Desktop/CS6620/K8sAndHPC/Advancing-Kubernetes-and-HPC.wiki/wiki.assets/InternalNetwork01.png)
+![](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/dbd85b867c7df0f929e1fcdddc0e640ba675aa77/wiki.assets/InternalNetwork01.png)
 
-   
+![](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/dbd85b867c7df0f929e1fcdddc0e640ba675aa77/wiki.assets/InternalNetwork02.png)
 
-   ![InternalNetwork02](/Users/vedaj/Desktop/CS6620/K8sAndHPC/Advancing-Kubernetes-and-HPC.wiki/wiki.assets/InternalNetwork02.png)
+![](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/dbd85b867c7df0f929e1fcdddc0e640ba675aa77/wiki.assets/InternalNetwork03.png)
 
-   
-
-   ![InternalNetwork03](/Users/vedaj/Desktop/CS6620/K8sAndHPC/Advancing-Kubernetes-and-HPC.wiki/wiki.assets/InternalNetwork03.png)
-
-   
-
-   
-
-   
 
    Create Router for internal network to external network: ``Network  > Routers > Create Router``
+![](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/dbd85b867c7df0f929e1fcdddc0e640ba675aa77/wiki.assets/CreateRouter.png)
 
-   ![CreateRouter](/Users/vedaj/Desktop/CS6620/K8sAndHPC/Advancing-Kubernetes-and-HPC.wiki/wiki.assets/CreateRouter.png)
-
-   
 
    - For the network, we used one floating IP, which can be obtained by going to `Network > Floating IPs` and then clicking on `Allocate IP to Project`.
    - This IP obtained  is assigned to the master node by going to `Compute > Instances` and then clicking on the drop down arrow next to `Create Snapshot` and then selecting `Associate Floating IP` .
@@ -39,7 +28,7 @@
 
    - The security group for the master node is the default one. But for the worker nodes, create an additional security group from `Network > Security Group` and clicking on `Create Security Group`. Configure it to allow SSH access by clicking on `Manage Rules` and adding a rule to allow SSH traffic from the default security group to the newly created (this) security group. The screenshot below illustrates the exact options to be selected.
 
-     ![SSHAddRule](/Users/vedaj/Desktop/CS6620/K8sAndHPC/Advancing-Kubernetes-and-HPC.wiki/wiki.assets/SSHAddRule.png)
+     ![](https://github.com/CS6620-S21/Advancing-Kubernetes-and-HPC/blob/dbd85b867c7df0f929e1fcdddc0e640ba675aa77/wiki.assets/SSHAddRule.png)
 
 4. Create and configure the instances. It is important to use the same node names, if you plan to use our scripts, unless you are planning to modify those to reflect the new names that you choose to use.
 
