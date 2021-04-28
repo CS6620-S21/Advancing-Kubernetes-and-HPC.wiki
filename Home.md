@@ -12,3 +12,16 @@ Visit https://youtu.be/R8buWw3OnJc for a complete overview of the project.
 | Vedaj Jeeja Padman | jeejapadman.v@northeastern.edu                  |
 | Yumeng Wu          | wu.yume@northeastern.edu                        |
 |                    |                                                 |
+
+Please see the respective guides for more information on each topic
+
+[Infrastructure setup](Infrastructure Setup)
+
+Kubernetes cluster setup
+
+Kubevirt setup
+
+Containerized Lustre setup, filesystem check & recovery
+
+Operator Setup (to do auto scale up/down)
+
