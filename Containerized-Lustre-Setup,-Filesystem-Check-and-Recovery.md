@@ -1,5 +1,3 @@
-# Containerized Lustre Setup, Filesystem Check & Recovery 
-
 ## Setup
 
 We use Helm to simplify the process of setting up containerized Lustre.
